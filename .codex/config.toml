@@ -1,0 +1,4 @@
+[mcp_servers.open-pencil]
+command = "npx"
+args = ["--yes", "--package=@open-pencil/mcp@0.19.0", "openpencil-mcp"]
+startup_timeout_sec = 90
